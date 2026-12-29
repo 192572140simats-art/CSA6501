@@ -1,0 +1,10 @@
+from transformers import pipeline
+
+classifier = pipeline("sentiment-analysis")
+
+text = input("Enter a sentence: ")
+
+output = classifier(text)
+
+print("Output:")
+print(output)
