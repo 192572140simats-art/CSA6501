@@ -1,0 +1,9 @@
+import torch
+
+a = torch.tensor([10, 20, 30])
+b = torch.tensor([5, 10, 15])
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
